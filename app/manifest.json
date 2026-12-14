@@ -1,11 +1,11 @@
 {
-    "name": "顺通达 ShunTongDa",
-    "short_name": "ShunTongDa",
+    "name": "AxisLink",
+    "short_name": "AxisLink",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0B5C52",
     "theme_color": "#0B5C52",
-    "description": "ShunTongDa transport management — driver, customer, dispatch and admin",
+    "description": "AxisLink transport management — driver, customer, dispatch and admin",
     "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
